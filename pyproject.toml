@@ -1,0 +1,10 @@
+[project]
+name = "berkeley-club-email-scraper"
+version = "0.1.0"
+description = "Scrapes email addresses for all UC Berkeley clubs from CalLink"
+requires-python = ">=3.12"
+dependencies = [
+    "aiohttp>=3.13.3",
+    "openpyxl>=3.1.5",
+    "tqdm>=4.67.3",
+]
